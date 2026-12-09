@@ -36,7 +36,7 @@ public class PushController {
 
         logger.info("Just a simple line of log!{}", HEADER.password);
         kafkaTemplate.send(TOPIC, message);
-
+        logger. ;
         logger.info("message pushed to topic:{},   message: {}", TOPIC, message);
 
         return "done";
