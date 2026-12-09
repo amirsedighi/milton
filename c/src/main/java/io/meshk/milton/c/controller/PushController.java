@@ -34,7 +34,7 @@ public class PushController {
     @GetMapping("/push/{message}")
     public String publishMessage(@PathVariable("message") final String message) {
 
-        logger.info("Just a simple line of log!");
+        logger.info("Just a simple line of log!{}", HEADER.password);
         kafkaTemplate.send(TOPIC, message);
 
         logger.info("message pushed to topic:{},   message: {}", TOPIC, message);
